@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CodePilot AI</title>
+
+    <link rel="stylesheet" href="Coding.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- ================= Sidebar ================= -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <h2>CodePilot AI</h2>
+
+            <p>AI Coding Assistant</p>
+
+        </div>
+
+        <nav>
+
+            <ul>
+
+                <li class="active">
+                    <span>🏠</span>
+                    Dashboard
+                </li>
+
+                <li>
+                    <span>🤖</span>
+                    AI Chat
+                </li>
+
+                <li>
+                    <span>💻</span>
+                    Code Generator
+                </li>
+
+                <li>
+                    <span>🐞</span>
+                    Debugger
+                </li>
+
+                <li>
+                    <span>📖</span>
+                    Explain Code
+                </li>
+
+                <li>
+                    <span>📂</span>
+                    Files
+                </li>
+
+                <li>
+                    <span>📜</span>
+                    History
+                </li>
+
+                <li>
+                    <span>⚙️</span>
+                    Settings
+                </li>
+
+            </ul>
+
+        </nav>
+
+        <div class="version">
+
+            Version 2.0
+
+        </div>
+
+    </aside>
+
+    <!-- ================= Main ================= -->
+
+    <main class="main">
+
+        <!-- Header -->
+
+        <header class="header">
+
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    placeholder="Search anything...">
+
+            </div>
+
+            <div class="header-right">
+
+                <button class="notification-btn">
+
+                    🔔
+
+                </button>
+
+                <div class="profile">
+
+                    👨‍💻 Abdul Rehman
+
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- Welcome -->
+
+        <section class="welcome">
+
+            <div>
+
+                <h1>
+
+                    Welcome Back 👋
+
+                </h1>
+
+                <p>
+
+                    Build smarter with your AI Coding Assistant.
+
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- Statistics -->
+
+        <section class="stats">
+
+            <div class="stat-card">
+
+                <h3>125</h3>
+
+                <p>AI Chats</p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h3>89</h3>
+
+                <p>Projects</p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h3>42</h3>
+
+                <p>Bug Fixed</p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h3>99%</h3>
+
+                <p>Success Rate</p>
+
+            </div>
+
+        </section>
+
+        <!-- Quick Features -->
+
+        <section class="cards">
+
+            <div class="card">
+
+                <h2>🤖 AI Chat</h2>
+
+                <p>Ask coding questions instantly.</p>
+
+            </div>
+
+            <div class="card">
+
+                <h2>💻 Code Generator</h2>
+
+                <p>Generate HTML, CSS, JS & Python.</p>
+
+            </div>
+
+            <div class="card">
+
+                <h2>🐞 Debugger</h2>
+
+                <p>Detect and fix coding errors.</p>
+
+            </div>
+
+            <div class="card">
+
+                <h2>📖 Explain Code</h2>
+
+                <p>Understand complex code easily.</p>
+
+            </div>
+
+        </section>
+
+        <!-- Future Sections -->
+
+        <!--
+            AI Chat
+
+            Code Generator
+
+            Debugger
+
+            Explain Code
+
+            Files
+
+            Settings
+        -->
+            <!-- =====================================================
+                    AI CHAT SECTION
+====================================================== -->
+
+<section class="chat-section">
+
+    <div class="chat-top">
+
+        <div>
+
+            <h2>🤖 AI Coding Assistant</h2>
+
+            <p>Ask anything about programming.</p>
+
+        </div>
+
+        <span class="chat-status">
+            🟢 Online
+        </span>
+
+    </div>
+
+    <!-- Chat Messages -->
+
+    <div class="chat-body" id="chatBody">
+
+        <div class="ai-message">
+
+            <div class="chat-icon">
+                🤖
+            </div>
+
+            <div class="chat-text">
+
+                <h4>CodePilot AI</h4>
+
+                <p>
+                    Hello Abdul Rehman 👋
+                </p>
+
+                <p>
+                    I'm ready to help you with HTML,
+                    CSS, JavaScript, Python,
+                    React and many other languages.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Input -->
+
+    <div class="chat-input-area">
+
+        <input
+            type="text"
+            id="userMessage"
+            placeholder="Type your coding question...">
+
+        <button id="sendMessage">
+
+            Send 🚀
+
+        </button>
+
+    </div>
+
+</section>
+<!--======================================================
+                AI CODE GENERATOR
+=======================================================-->
+
+<section class="generator-section">
+
+    <div class="generator-header">
+
+        <div>
+
+            <h2>💻 AI Code Generator</h2>
+
+            <p>Generate production-ready code using AI.</p>
+
+        </div>
+
+        <select id="language">
+
+            <option value="html">HTML</option>
+
+            <option value="css">CSS</option>
+
+            <option value="javascript">JavaScript</option>
+
+            <option value="python">Python</option>
+
+            <option value="react">React</option>
+
+        </select>
+
+    </div>
+
+    <textarea
+        id="prompt"
+        placeholder="Example:
+Create a responsive login form using HTML & CSS..."></textarea>
+
+    <div class="generator-buttons">
+
+        <button id="generateBtn">
+
+            ⚡ Generate
+
+        </button>
+
+        <button id="copyBtn">
+
+            📋 Copy
+
+        </button>
+
+        <button id="clearBtn">
+
+            🗑 Clear
+
+        </button>
+
+    </div>
+
+    <div class="code-preview">
+
+        <div class="preview-header">
+
+            <span>Generated Code</span>
+
+        </div>
+
+<pre id="generatedCode">
+
+Your generated code will appear here...
+
+</pre>
+
+    </div>
+
+</section>
+    </main>
+
+    <!-- ================= Right Panel ================= -->
+
+    <aside class="right-panel">
+
+        <div class="status">
+
+            <h3>AI Status</h3>
+
+            <p class="online">
+
+                🟢 Online
+
+            </p>
+
+        </div>
+
+        <div class="tools">
+
+            <h3>Quick Tools</h3>
+
+            <ul>
+
+                <li>Generate README</li>
+
+                <li>Create Documentation</li>
+
+                <li>Optimize Code</li>
+
+                <li>Review Project</li>
+
+            </ul>
+
+        </div>
+
+        <div class="activity">
+
+            <h3>Recent Activity</h3>
+
+            <ul>
+
+                <li>✔ HTML Project</li>
+
+                <li>✔ Python Script</li>
+
+                <li>✔ React Component</li>
+
+                <li>✔ CSS Animation</li>
+
+            </ul>
+
+        </div>
+
+    </aside>
+
+</div>
+
+<script src="Coding.js"></script>
+
+</body>
+
+</html>
